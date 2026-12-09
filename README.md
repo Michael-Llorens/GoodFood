@@ -52,3 +52,4 @@ Clone this repository and open it with Android Studio:
 
 ```bash
 git clone https://github.com/Michael-Llorens/GoodFood.git
+```
