@@ -38,10 +38,11 @@ GoodFood was created as a personal project to improve my programming skills and 
 
 ## 👨‍💻 Author
 
-**Michael Llorens Barberá**  
+**Michael Llorens Barberà**  
 Full-stack developer | JS, Kotlin, Java, Python, PHP, Hibernate, Spring Boot, SQL, and APIs.  
-📧 [LinkedIn Profile](https://www.linkedin.com/in/michael-llorens-barbera-32b9272b3/)  
-🌐 [My Portfolio](https://github.com/Michael-Llorens)
+💼 [LinkedIn Profile](https://www.linkedin.com/in/michael-llorens-barbera-32b9272b3/)  
+📧 [metalogicweb@gmail.com](mailto:metalogicweb@gmail.com)  
+🌐 [My Portfolio](https://portafolio-michael-eight.vercel.app)
 
 ---
 
@@ -51,3 +52,4 @@ Clone this repository and open it with Android Studio:
 
 ```bash
 git clone https://github.com/Michael-Llorens/GoodFood.git
+```
